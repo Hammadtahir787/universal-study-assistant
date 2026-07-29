@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Virtual envs and IDE
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+
+# Database
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Keys and certificates
+*.pem
+*.key
+secrets.json
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Chrome extension build outputs
+extension/dist/
+
+# PDF worker cache
+lib/*.worker.js
+
+# Ignore backend config that may contain API keys
+backend/config.py
+backend/venv/
+**/__pycache__/
+*.pyc
+backend/.env
